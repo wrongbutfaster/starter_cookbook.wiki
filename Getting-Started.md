@@ -23,7 +23,7 @@ That's bloody it. You have all you need to get started.
 You can generally classify all dishes as Wet or Dry[^1] :
 
 ### For wet dishes like [[Stews]] and [[braises]] three basic components:
-- [ ] Make a stock. [[Dashi Stock]] is my goto due to its speed and convenience over all other stocks. And can be made vegetarian if that's your go
+- [ ] Make a [[stock|Stocks]]. Dashi Stock is my goto due to its speed and convenience over all other stocks. And can be made vegetarian if that's your go
 - [ ] Make a [[mirepoix]]. Since the alternative is that you're just boiling things in stock.
 - [ ] Pick a protein (can be either/or meat and veg). And then figure out its cook time to be immersed in liquid. [[braises| Braises]] has an ultra basic list of recipes
 
