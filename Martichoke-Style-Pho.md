@@ -1,3 +1,5 @@
+This recipe comes with a 6 beer minimum and serves people for days. Freeze the rest and your lunch is sorted for the next week:
+
 # Ingredients:
 - 1 Onion
 - 1 Large pc of ginger
@@ -10,7 +12,7 @@
 
 ## Beef Stock:
 
-- 3kg Beef Bones. Choose bones with as much marrow as possible. AND ask the butcher to cut into smaller pieces. Helps with marrow extraction.
+- 3kg-4kg Beef Bones. Choose bones with as much marrow as possible. AND ask the butcher to cut into smaller pieces. Helps with marrow extraction.
 
 ## Spice Mix: 
 (I've never measured, always eyeballed it! Unspecified amounts usually added enough to half fill an 18cm frypan)
