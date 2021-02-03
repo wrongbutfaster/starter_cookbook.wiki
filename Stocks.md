@@ -13,9 +13,9 @@ Add cold water to beef bones to cover and bring to boil. Reduce heat to a simmer
 Add cold water to fish bones to cover and bring to boil. Reduce heat to a simmer and skim off impurities occasionally. Add fennel fronds, onion and celery, spike with pernod or other aniseed flavoured liquor and let simmer for 20-30 minutes.
 (A standard mirepoix is not used in this instance as the flavour of carrot tends to overpower the aroma of the fish)
 ## Dashi Stock
-1L water
-20g Konbu
-10g Katsuobushi
+- 1L water
+- 20g Konbu
+- 10g Katsuobushi
 
 
 Dab the konbu with a wet paper towel or chux to remove the excess white mould on the konbu[^1]. Add the kelp to cold water and heat to (on med low) 60C for 60minutes. Remove the kelp and bring the water to 90C. Add the katsuobushi and let sit for another two minutes. Turn off the heat then strain.
