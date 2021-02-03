@@ -1,0 +1,1 @@
+See [[Braises]]. The only general difference is that a stew is generally covered while simmering, and a braise has the lid off.
