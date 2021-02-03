@@ -1,4 +1,4 @@
-## Chicken Stew
+Ingredients:
 - 2 Carrots
 - 1 Onion
 - 2 Cloves of Garlic
