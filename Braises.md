@@ -1,5 +1,5 @@
 # Almost every braising/stew recipe follows this formula:
-In a sufficiently sized pot:
+In a sufficiently sized pot: <br />
 Brown then remove Protein -> Soften [[Mirepoix]] (or other base)-> Deglaze -> Re-add Protein -> Add stock then simmer.
 
 ## Browning Proteins:
