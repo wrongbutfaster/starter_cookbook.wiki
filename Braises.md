@@ -1,3 +1,7 @@
+
+# TLDR:
+Follow the recipe for a [[Chicken Stew]]. Then read further below to be able to adapt a stew to other recipes and ingredients.
+
 # Almost every braising/stew recipe follows this formula:
 In a sufficiently sized pot: <br />
 1. Brown then remove Protein from pot
